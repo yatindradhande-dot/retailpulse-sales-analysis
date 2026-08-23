@@ -1,0 +1,71 @@
+ProductID,ProductName,Category,SubCategory,UnitCost,UnitPrice
+PROD-0001,Wireless Earbuds Pro,Electronics,Headphones,262.63,376.19
+PROD-0002,Noise Cancelling Headset,Electronics,Headphones,103.61,144.62
+PROD-0003,Bluetooth Sport Buds,Electronics,Headphones,38.1,45.86
+PROD-0004,Galaxy A-Series Phone,Electronics,Smartphones,48.3,61.44
+PROD-0005,Budget Android Phone,Electronics,Smartphones,68.38,97.6
+PROD-0006,Prime Smartphone X,Electronics,Smartphones,169.33,223.06
+PROD-0007,14-inch Ultrabook,Electronics,Laptops,54.46,70.99
+PROD-0008,"Gaming Laptop 15""",Electronics,Laptops,69.21,97.18
+PROD-0009,Budget Notebook,Electronics,Laptops,225.58,317.64
+PROD-0010,Mirrorless Camera Kit,Electronics,Cameras,319.97,438.99
+PROD-0011,Action Camera 4K,Electronics,Cameras,162.81,196.37
+PROD-0012,Instant Print Camera,Electronics,Cameras,108.89,144.87
+PROD-0013,USB-C Hub,Electronics,Accessories,28.51,36.88
+PROD-0014,Phone Case,Electronics,Accessories,14.95,18.01
+PROD-0015,Screen Protector,Electronics,Accessories,263.09,403.98
+PROD-0016,Charging Cable,Electronics,Accessories,167.67,226.02
+PROD-0017,Ergonomic Office Chair,Furniture,Chairs,199.6,262.72
+PROD-0018,Mesh Task Chair,Furniture,Chairs,239.17,321.8
+PROD-0019,Recliner Chair,Furniture,Chairs,46.08,53.56
+PROD-0020,Adjustable Desk,Furniture,Tables,219.07,277.53
+PROD-0021,Round Dining Table,Furniture,Tables,95.09,129.8
+PROD-0022,Coffee Table,Furniture,Tables,67.89,90.49
+PROD-0023,5-Shelf Bookcase,Furniture,Bookcases,214.34,312.16
+PROD-0024,Corner Bookshelf,Furniture,Bookcases,165.18,197.44
+PROD-0025,Ladder Shelf,Furniture,Bookcases,54.12,79.02
+PROD-0026,Storage Cabinet,Furniture,Storage,234.94,304.66
+PROD-0027,Filing Cart,Furniture,Storage,234.77,273.89
+PROD-0028,Stackable Bin Set,Furniture,Storage,208.34,285.12
+PROD-0029,LED Desk Lamp,Furniture,Lighting,277.39,330.36
+PROD-0030,Floor Lamp,Furniture,Lighting,236.67,343.3
+PROD-0031,Smart Bulb Pack,Furniture,Lighting,100.92,156.4
+PROD-0032,Copy Paper Ream,Office Supplies,Paper,19.09,24.62
+PROD-0033,Sticky Notes Pack,Office Supplies,Paper,33.04,43.8
+PROD-0034,Notebook Set,Office Supplies,Paper,39.77,58.07
+PROD-0035,3-Ring Binder,Office Supplies,Binders,11.0,16.22
+PROD-0036,Presentation Binder,Office Supplies,Binders,24.34,31.4
+PROD-0037,Report Cover Set,Office Supplies,Binders,29.01,40.7
+PROD-0038,Gel Pen Set,Office Supplies,Pens & Art Supplies,8.31,10.02
+PROD-0039,Marker Pack,Office Supplies,Pens & Art Supplies,9.85,12.14
+PROD-0040,Watercolor Kit,Office Supplies,Pens & Art Supplies,4.26,5.5
+PROD-0041,Address Label Roll,Office Supplies,Labels,12.68,17.31
+PROD-0042,Shipping Label Pack,Office Supplies,Labels,14.3,20.47
+PROD-0043,Color Coding Labels,Office Supplies,Labels,12.99,16.33
+PROD-0044,Desk Organizer,Office Supplies,Storage & Organization,34.6,53.43
+PROD-0045,File Sorter,Office Supplies,Storage & Organization,27.81,33.04
+PROD-0046,Drawer Tray,Office Supplies,Storage & Organization,38.59,56.51
+PROD-0047,Cotton T-Shirt,Clothing,Men's Apparel,69.56,107.61
+PROD-0048,Slim Fit Jeans,Clothing,Men's Apparel,66.09,79.36
+PROD-0049,Casual Jacket,Clothing,Men's Apparel,66.03,82.53
+PROD-0050,Summer Dress,Clothing,Women's Apparel,55.66,82.45
+PROD-0051,Yoga Leggings,Clothing,Women's Apparel,59.02,83.84
+PROD-0052,Blouse,Clothing,Women's Apparel,40.79,56.33
+PROD-0053,Running Shoes,Clothing,Footwear,26.0,34.21
+PROD-0054,Canvas Sneakers,Clothing,Footwear,38.28,53.72
+PROD-0055,Sandals,Clothing,Footwear,66.97,79.51
+PROD-0056,Leather Belt,Clothing,Clothing Accessories,42.55,53.67
+PROD-0057,Wool Scarf,Clothing,Clothing Accessories,70.73,91.78
+PROD-0058,Baseball Cap,Clothing,Clothing Accessories,71.67,91.8
+PROD-0059,Non-Stick Pan Set,Home & Kitchen,Cookware,10.27,14.99
+PROD-0060,Stockpot,Home & Kitchen,Cookware,90.6,130.68
+PROD-0061,Cast Iron Skillet,Home & Kitchen,Cookware,60.43,85.55
+PROD-0062,Coffee Maker,Home & Kitchen,Small Appliances,49.4,58.06
+PROD-0063,Blender,Home & Kitchen,Small Appliances,68.79,85.1
+PROD-0064,Toaster Oven,Home & Kitchen,Small Appliances,57.26,70.7
+PROD-0065,Wall Art Set,Home & Kitchen,Decor,39.54,58.57
+PROD-0066,Throw Pillow Pack,Home & Kitchen,Decor,47.15,65.12
+PROD-0067,Table Vase,Home & Kitchen,Decor,72.28,97.15
+PROD-0068,Queen Sheet Set,Home & Kitchen,Bedding,47.81,68.03
+PROD-0069,Comforter,Home & Kitchen,Bedding,15.33,18.24
+PROD-0070,Pillow Pair,Home & Kitchen,Bedding,96.23,128.35

@@ -1,0 +1,11 @@
+CustomerID,CustomerName,Region,Segment,lifetime_revenue,lifetime_profit,orders
+CUST-00327,Rebecca Sanders,Central,Consumer,6156.53,927.1800000000001,15
+CUST-00310,Scott Rose,West,Consumer,5526.37,635.07,10
+CUST-00517,April Pace,West,Consumer,5440.1,514.08,12
+CUST-00386,Monica Rogers,East,Consumer,5365.24,728.84,11
+CUST-01173,Maureen Bailey,South,Home Office,5317.4,824.5899999999999,9
+CUST-01043,Isaac Williams,South,Corporate,5284.73,537.64,11
+CUST-01153,Paul Gordon,West,Consumer,5153.22,319.43,10
+CUST-00346,Tim Wilson,West,Consumer,5082.56,497.39,8
+CUST-00774,Laura Bruce,West,Corporate,5071.7699999999995,1047.27,12
+CUST-00459,Roger Lee,East,Corporate,4946.17,556.42,10
